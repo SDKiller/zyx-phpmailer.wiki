@@ -1,6 +1,6 @@
 > Unknown method: zyx\phpmailer\Message::getSwiftMessage() 
 
-Using Yii 2 app beta in debug mode? 
+Using Yii 2 app **beta** in **debug** mode? 
 
 See this issues: https://github.com/yiisoft/yii2/issues/2870 , https://github.com/yiisoft/yii2/issues/3278
 
