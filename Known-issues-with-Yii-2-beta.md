@@ -2,7 +2,7 @@
 
 Using Yii 2 app beta in debug mode? 
 
-See this issues: yiisoft/yii2#2870 , yiisoft/yii2#3278
+See this issues: https://github.com/yiisoft/yii2/issues/2870 , https://github.com/yiisoft/yii2/issues/3278
 
 Have been fixed already in https://github.com/yiisoft/yii2-debug/ dev-master: refer to https://github.com/yiisoft/yii2-debug/commit/1d0d2a02d9651978285013a9449cb54fc5842fa1
 
