@@ -1,1 +1,1 @@
-![PHPMailer](https://raw.github.com/PHPMailer/PHPMailer/master/examples/images/phpmailer.png) ![Yii](http://static.yiiframework.com/files/logo/yii.png)
+![Yii](https://avatars0.githubusercontent.com/u/993323?s=100)![PHPMailer](https://avatars1.githubusercontent.com/u/3959702?s=100) 
