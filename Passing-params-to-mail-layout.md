@@ -1,1 +1,1 @@
-See #7
+See https://github.com/SDKiller/zyx-phpmailer/issues/7
